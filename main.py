@@ -172,5 +172,4 @@ def main():
     crossroads(player_stats)
 
 
-if __name__ == "__main__":
-    main()
+main()
