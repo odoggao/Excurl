@@ -1,2 +1,3 @@
 for i in range(67):
-    print(i)
+    x+=1
+print(x)
